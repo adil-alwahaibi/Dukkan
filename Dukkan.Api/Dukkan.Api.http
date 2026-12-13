@@ -1,0 +1,7 @@
+@Dukkan.Api_HostAddress = http://localhost:5153
+
+GET {{Dukkan.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
